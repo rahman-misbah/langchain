@@ -1,0 +1,22 @@
+id,date,customer,category,product,rating,complaint
+1001,2026-01-04,Aarav Sharma,Delivery,Wireless Earbuds,2,"Package arrived 6 days late, and the box was crushed."
+1002,2026-01-11,Fatima Khan,Product Quality,Smart Watch,1,The strap broke within a week of normal use.
+1003,2026-01-19,Rohan Verma,Billing,Laptop Stand,3,"I was charged twice for the same order. Refund took 10 days."
+1004,2026-01-27,Sneha Iyer,Delivery,Bluetooth Speaker,2,Courier marked it delivered but I never received it.
+1005,2026-02-02,Imran Ali,Customer Support,Mechanical Keyboard,2,"Support chat closed my ticket without resolving the issue."
+1006,2026-02-09,Priya Nair,Product Quality,USB-C Hub,1,"Two of the four ports stopped working after a month.
+The replacement has the same problem."
+1007,2026-02-14,Kabir Mehta,Delivery,Gaming Mouse,3,Delivery was late but the product works fine.
+1008,2026-02-21,Ananya Das,Returns,Wireless Earbuds,2,"Return pickup was scheduled three times and missed every time."
+1009,2026-02-28,Zoya Siddiqui,Billing,Smart Watch,,Coupon code was not applied at checkout.
+1010,2026-03-03,Vikram Rao,Delivery,Laptop Stand,1,"Arrived two weeks late; the order page still says ""in transit""."
+1011,2026-03-07,Meera Pillai,Product Quality,Bluetooth Speaker,2,Battery drains fully in under two hours.
+1012,2026-03-12,Arjun Singh,Delivery,USB-C Hub,2,Delivery partner asked for extra money at the door.
+1013,2026-03-15,Nisha Gupta,Customer Support,Wireless Earbuds,1,"Called the helpline 5 times, waited 40+ minutes each time."
+1014,2026-03-19,Farhan Qureshi,Delivery,Mechanical Keyboard,3,Late by four days. Tracking never updated.
+1015,2026-03-24,Divya Menon,Returns,Gaming Mouse,2,Refund was issued as store credit instead of to my card.
+1016,2026-03-29,Rahul Joshi,Product Quality,Smart Watch,1,"Heart-rate sensor shows random values, sometimes 200+ bpm while resting."
+1017,2026-04-02,Ayesha Begum,Delivery,Wireless Earbuds,2,Wrong item delivered — received a phone case instead.
+1018,2026-04-08,Siddharth Kulkarni,Billing,Bluetooth Speaker,3,Invoice shows the wrong GST number.
+1019,2026-04-13,Tanvi Bhatt,Customer Support,Laptop Stand,2,"Email support replies are clearly automated and don't address my question."
+1020,2026-04-18,Yusuf Ansari,Delivery,Smart Watch,1,"Package was left outside in the rain; the box and manual were soaked."
