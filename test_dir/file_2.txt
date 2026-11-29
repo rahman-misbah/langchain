@@ -1,0 +1,15 @@
+CUDA vs Triton
+
+CUDA gives full, low-level control over threads, blocks, and memory, but it only runs on NVIDIA hardware. Triton is a Python-based language that works at the level of blocks instead of individual threads, and its compiler handles many low-level details automatically. Triton kernels can target more than one vendor's hardware.
+
+Edge Cases for Your Loader
+
+This line has Unicode: café, naïve, résumé, 東京, Ελληνικά, emoji 🚀.
+This line has a tab	in the middle and trailing spaces.
+The next section is separated by three blank lines.
+
+
+
+Final Section
+
+If your loader works correctly, it should return one Document whose page_content contains all of this text, and whose metadata includes the source file path.
