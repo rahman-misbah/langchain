@@ -32,7 +32,7 @@ class DirectoryLoader(BaseLoader):
     ) -> None:
         self.dir_path = Path(dir_path)
         self.glob = glob
-        self.exclude = exclude
+        self.exclude = tuple(exclude)
         self.loaders = loaders
 
     def _iter_files(self) -> Iterator[Path]:
@@ -61,7 +61,7 @@ class DirectoryLoader(BaseLoader):
         for file in self._iter_files():
             loader = self.loaders[file.suffix](file)
 
-            yield from loader.load()
+            yield from loader.lazy_load()
 
 
 # Test
