@@ -1,0 +1,31 @@
+Introduction to Parallel Computing
+
+Parallel computing is the practice of breaking a large problem into smaller pieces that can be solved at the same time on multiple processors. Instead of waiting for one core to finish every step in order, the work is spread across many cores, many machines, or thousands of GPU threads.
+
+Why It Matters
+
+Modern machine learning models are trained on billions of tokens and have billions of parameters. No single processor can do that work in a reasonable time. Data parallelism, tensor parallelism, and pipeline parallelism are three common strategies used to split training across many GPUs.
+
+GPUs and SIMT
+
+A GPU runs thousands of lightweight threads grouped into warps of 32. Every thread in a warp executes the same instruction on different data, a model called SIMT (Single Instruction, Multiple Threads). When threads in a warp take different branches, the warp has to run each branch one after the other. This is called warp divergence, and it hurts performance.
+
+Memory Hierarchy
+
+Speed on a GPU usually depends more on memory access than on arithmetic. Registers are the fastest, then shared memory, then L2 cache, and finally global memory (HBM), which is large but slow. Good kernels load data once into shared memory and reuse it many times. This is the core idea behind tiled matrix multiplication.
+
+CUDA vs Triton
+
+CUDA gives full, low-level control over threads, blocks, and memory, but it only runs on NVIDIA hardware. Triton is a Python-based language that works at the level of blocks instead of individual threads, and its compiler handles many low-level details automatically. Triton kernels can target more than one vendor's hardware.
+
+Edge Cases for Your Loader
+
+This line has Unicode: café, naïve, résumé, 東京, Ελληνικά, emoji 🚀.
+This line has a tab	in the middle and trailing spaces.
+The next section is separated by three blank lines.
+
+
+
+Final Section
+
+If your loader works correctly, it should return one Document whose page_content contains all of this text, and whose metadata includes the source file path.
