@@ -2,3 +2,4 @@
 venv
 scratchpad.py
 __pycache__/*
+my_chroma_db/
